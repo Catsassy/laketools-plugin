@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "identifier": "com.tong.plugins.laketools",
+  "name": "LakeTools",
+  "version": "1.0.4",
+  "developerName": "Tong",
+  "executable": "LakeTools",
+  "arguments": [],
+  "icon": "icon.png",
+  "autoStart": true,
+  "permissions": [
+    "accessibility"
+  ],
+  "lake": {
+    "size": "big",
+    "glance": {
+      "systemImage": "square.grid.2x2"
+    }
+  },
+  "settings": [
+    {
+      "id": "startTab",
+      "type": "select",
+      "title": "Open On Tab",
+      "description": "Tab shown when the lake opens",
+      "systemImage": "rectangle.topthird.inset.filled",
+      "tint": "cyan",
+      "options": [
+        {
+          "title": "Last Used",
+          "systemImage": "clock.arrow.circlepath"
+        },
+        {
+          "title": "Microphone",
+          "systemImage": "mic.fill"
+        },
+        {
+          "title": "Close All",
+          "systemImage": "xmark.square"
+        },
+        {
+          "title": "Quick Notes",
+          "systemImage": "note.text"
+        },
+        {
+          "title": "Translate",
+          "systemImage": "character.bubble"
+        },
+        {
+          "title": "Screenshot",
+          "systemImage": "camera.viewfinder"
+        }
+      ],
+      "default": "Last Used"
+    },
+    {
+      "id": "micIndicator",
+      "type": "switch",
+      "title": "Show Muted Mic in Notch",
+      "description": "Keep a red mic icon in the notch while the microphone is muted",
+      "systemImage": "mic.slash.fill",
+      "tint": "red",
+      "default": true
+    },
+    {
+      "id": "autoCopyTranslation",
+      "type": "switch",
+      "title": "Copy Translation Automatically",
+      "description": "Put each translation on the clipboard",
+      "systemImage": "doc.on.clipboard",
+      "tint": "cyan",
+      "default": true
+    },
+    {
+      "id": "shotAction",
+      "type": "select",
+      "title": "After Screenshot",
+      "description": "What CleanShot X does after a capture",
+      "systemImage": "camera.viewfinder",
+      "tint": "indigo",
+      "options": [
+        {
+          "title": "CleanShot Default",
+          "systemImage": "gearshape"
+        },
+        {
+          "title": "Copy",
+          "systemImage": "doc.on.doc"
+        },
+        {
+          "title": "Save",
+          "systemImage": "square.and.arrow.down"
+        },
+        {
+          "title": "Annotate",
+          "systemImage": "pencil.tip"
+        },
+        {
+          "title": "Pin",
+          "systemImage": "pin"
+        },
+        {
+          "title": "Upload",
+          "systemImage": "icloud.and.arrow.up"
+        }
+      ],
+      "default": "CleanShot Default"
+    }
+  ]
+}
